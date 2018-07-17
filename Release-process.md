@@ -2,7 +2,7 @@
 
 1. Bump the version number in `package.json` and `src/linter.ts`
 
-2.Use `./scripts/generate-changelog.js` (after building it with tsc -p scripts) to generate the changelog diff. This script expects a Github.com personal access token to exist at ~/github_token.txt with "repo" permissions. Copy the information that the script generates to the `CHANGELOG.md` and edit it so that it is in the correct format.
+2. Use `./scripts/generate-changelog.js` (after building it with `tsc -p scripts`) to generate the changelog diff. This script expects a Github.com personal access token to exist at `~/github_token.txt` with "repo" permissions. Copy the information that the script generates to the `CHANGELOG.md` and edit it so that it is in the correct format.
 
 3. Commit with message Prepare release <version>.
 
@@ -10,9 +10,9 @@
 
 5. Once your PR is merged, wait for the tests to pass on CircleCI for develop.
 
-6. Create a "Release" on GitHub with the proper tag version and notes from the changelog (copy them). The tag should be identical to the version in package.json
+6. Create a "Release" on GitHub with the proper tag version and notes from the changelog (copy them). The tag should be identical to the version in `package.json`
 
-7. Run yarn run publish:local. The `New version` prompted by the publish script should be the same release version you have been using everywhere else.
+7. Run `yarn run publish:local`. The `New version` prompted by the publish script should be the same release version you have been using everywhere else.
 
 ## To build the docs
 
