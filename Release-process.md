@@ -8,7 +8,7 @@
 
 4. Push your branch to GitHub and make a PR.
 
-5. Once your PR is merged, wait for the tests to pass on CircleCI for `develop`.
+5. Once your PR is merged, wait for the tests to pass on CircleCI for `master`.
 
 6. Create a "Release" on GitHub with the proper tag version and notes from the changelog (copy them). The tag should be identical to the version in `package.json`
 
