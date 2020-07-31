@@ -4,7 +4,7 @@
 
 2. Run `node ./scripts/generate-changelog.js` (after building it with `tsc -p scripts`) to generate the changelog diff. This script expects a Github.com personal access token to exist at `~/github_token.txt` with "repo" permissions. Copy the information that the script generates to the `CHANGELOG.md` file and clean it up / do some copy editing.
 
-3. Commit with message Prepare `release &lt;version&gt;`.
+3. Commit with message `Prepare release &lt;version&gt;`.
 
 4. Push your branch (for example, named `ad/prep-5.15.0') to GitHub and make a PR.
 
